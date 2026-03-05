@@ -27,11 +27,11 @@ The analysis combines **orders** and **products** tables to calculate revenue an
 
 Key steps included:
 
-### 1️. Total Revenue: Revenue was calculated by summing all completed order values.
-### 2️. Total Profit: Profit was calculated using product margin information. This shows how much money the business actually earns after product costs.
-### 3️. Category Profitability: Products were grouped by category to identify which categories generate the highest margins. This helps businesses prioritize profitable product segments.
-### 4️. Brand Profitability: Brand-level profitability was analyzed to determine which brands deliver the strongest margins.
-### 5️. Refund Impact: Refunded orders were analyzed to measure their impact on:
+1️. Total Revenue: Revenue was calculated by summing all completed order values.
+2️. Total Profit: Profit was calculated using product margin information. This shows how much money the business actually earns after product costs.
+3️. Category Profitability: Products were grouped by category to identify which categories generate the highest margins. This helps businesses prioritize profitable product segments.
+4️. Brand Profitability: Brand-level profitability was analyzed to determine which brands deliver the strongest margins.
+5️. Refund Impact: Refunded orders were analyzed to measure their impact on:
 - lost revenue
 - lost profit
 - refund rate
