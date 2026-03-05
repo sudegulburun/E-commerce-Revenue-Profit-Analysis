@@ -1,5 +1,7 @@
 # Revenue & Profit Analysis
 
+![download](https://github.com/user-attachments/assets/295ef40e-5266-4b64-a939-a141651066c3)
+
 ## Executive Summary
 
 This analysis evaluates the financial performance of the e-commerce platform by analyzing revenue, profit, and product-level profitability.
